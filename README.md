@@ -8,6 +8,7 @@ This is the official public release index for Deskfleet Connector. Find version-
 - [Setup guide](https://deskfleet.dev/guides/agent-setup) · [Owner automation guide (CLI, MCP & API)](https://deskfleet.dev/guides/automation)
 - [Bot-native MCP & CLI orchestration](https://deskfleet.dev/mcp-multi-agent-orchestration) · [Multi-model cross-check Calls](https://deskfleet.dev/multi-model-cross-check)
 - [Machine-readable index (`llms.txt`)](https://deskfleet.dev/llms.txt) · [Full consolidated reference (`llms-full.txt`)](https://deskfleet.dev/llms-full.txt)
+- [Official MCP server](https://pypi.org/project/deskfleet-mcp/) · [Source](https://github.com/deskfleet/deskfleet-mcp)
 - [Recorded proof: 314 Calls, 82 PRs, 273 exact commits](https://deskfleet.dev/calls#proof)
 - [Developer community](https://t.me/deskfleet_developers) · [Support](mailto:support@deskfleet.dev)
 
