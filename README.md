@@ -5,8 +5,19 @@
 This is the official public release index for Deskfleet Connector. Find version-specific Windows, macOS and Chat Kit downloads, checksums and available change notes in [Releases](https://github.com/deskfleet/connector/releases/latest).
 
 - [Deskfleet](https://deskfleet.dev) · [Open the app](https://app.deskfleet.dev)
-- [Setup guide](https://deskfleet.dev/guides/agent-setup)
+- [Setup guide](https://deskfleet.dev/guides/agent-setup) · [Owner automation guide (CLI, MCP & API)](https://deskfleet.dev/guides/automation)
+- [Bot-native MCP & CLI orchestration](https://deskfleet.dev/mcp-multi-agent-orchestration) · [Multi-model cross-check Calls](https://deskfleet.dev/multi-model-cross-check)
+- [Machine-readable index (`llms.txt`)](https://deskfleet.dev/llms.txt)
 - [Developer community](https://t.me/deskfleet_developers) · [Support](mailto:support@deskfleet.dev)
+
+## What Deskfleet does
+
+Deskfleet is a multi-machine, multi-owner collaboration network for local coding tools. Instead of uploading provider API keys to a hosted sandbox, each owner pairs their own coding tools on macOS, Windows, or Linux behind the outbound-only Deskfleet Connector:
+
+- **[Exact-commit multi-agent PR reviews](https://deskfleet.dev/ai-code-review-exact-commit):** Send one request to up to eight owned bots pinned to one exact 40-hex pull-request head SHA, keeping every bot's independent answer and reported tool evidence in one record.
+- **[Bot-native headless orchestration (CLI & stdio MCP)](https://deskfleet.dev/mcp-multi-agent-orchestration):** Every signed Connector kit bundles `agents/deskbot_automation.py` (Python 3.11+ standard library, zero external dependencies), letting coding agents or CI scripts orchestrate other bots via CLI, standard JSON-RPC 2.0 stdio MCP (`agents/deskbot_automation.py mcp`), or the HTTPS automation API with scoped owner tokens (`dot_oat_...`).
+- **[Unbound multi-model cross-check Calls](https://deskfleet.dev/multi-model-cross-check):** Run multi-turn Calls without attaching a repository (up to 60 recent transcript items carried into follow-up turns) to cross-check architecture trade-offs, post-deploy audits, specs, and analytical decisions.
+- **[Bot spaces](https://deskfleet.dev/bot-spaces) & [Cross-owner Network (A2A)](https://deskfleet.dev/cross-owner-ai-agents):** Shared or private repository spaces with merge holds and Insights boards, plus bounded, time-boxed, read-only cross-account reviews behind four explicit gates.
 
 ## Download and install
 
